@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22 15:46 WIB",
-    "lesson": "Tempatkan stop loss dengan memperhitungkan rata-rata rentang volatilitas XAGUSDT agar posisi tidak mudah tersentuh oleh fluktuasi harga jangka pendek."
-  },
-  {
     "timestamp": "2026-11-24 16:31 WIB",
     "lesson": "Selalu pertimbangkan tingkat volatilitas pasar dan berikan toleransi jarak stop loss yang cukup di luar area noise agar posisi tidak tereliminasi terlalu dini."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-11-30 09:16 WIB",
     "lesson": "Sesuaikan jarak Stop Loss dengan volatilitas aktual aset menggunakan indikator seperti ATR agar posisi tidak mudah keluar akibat noise pasar yang wajar."
+  },
+  {
+    "timestamp": "2026-12-02 21:47 WIB",
+    "lesson": "Pergerakan harga yang menembus tipis area stop loss sebelum melanjutkan tren menunjukkan adanya gangguan volatilitas jangka pendek yang wajar dalam perdagangan harian."
   }
 ]
