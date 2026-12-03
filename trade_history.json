@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24 16:31 WIB",
-    "lesson": "Selalu pertimbangkan tingkat volatilitas pasar dan berikan toleransi jarak stop loss yang cukup di luar area noise agar posisi tidak tereliminasi terlalu dini."
-  },
-  {
     "timestamp": "2026-11-25 15:46 WIB",
     "lesson": "Gunakan perhitungan berbasis Average True Range (ATR) atau letakkan stop loss di luar level swing struktural yang valid agar posisi memiliki ruang gerak yang cukup dari fluktuasi harian."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-02 21:47 WIB",
     "lesson": "Pergerakan harga yang menembus tipis area stop loss sebelum melanjutkan tren menunjukkan adanya gangguan volatilitas jangka pendek yang wajar dalam perdagangan harian."
+  },
+  {
+    "timestamp": "2026-12-03 12:01 WIB",
+    "lesson": "Tempatkan stop loss di luar rentang volatilitas rata-rata XAUUSDT agar posisi tidak mudah tersentuh oleh noise pergerakan harga jangka pendek."
   }
 ]
