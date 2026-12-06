@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25 15:46 WIB",
-    "lesson": "Gunakan perhitungan berbasis Average True Range (ATR) atau letakkan stop loss di luar level swing struktural yang valid agar posisi memiliki ruang gerak yang cukup dari fluktuasi harian."
-  },
-  {
     "timestamp": "2026-11-27 03:46 WIB",
     "lesson": "Sesuaikan jarak stop loss dengan rentang volatilitas aset seperti menggunakan ATR agar posisi tidak mudah tersapu pergerakan noise pasar."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-03 12:01 WIB",
     "lesson": "Tempatkan stop loss di luar rentang volatilitas rata-rata XAUUSDT agar posisi tidak mudah tersentuh oleh noise pergerakan harga jangka pendek."
+  },
+  {
+    "timestamp": "2026-12-06 09:03 WIB",
+    "lesson": "Berikan ruang bernapas yang cukup pada penempatan Stop Loss sesuai tingkat volatilitas aset atau di luar area support struktural agar posisi tidak mudah terkena noise pasar."
   }
 ]
