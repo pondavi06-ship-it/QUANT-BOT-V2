@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27 03:46 WIB",
-    "lesson": "Sesuaikan jarak stop loss dengan rentang volatilitas aset seperti menggunakan ATR agar posisi tidak mudah tersapu pergerakan noise pasar."
-  },
-  {
     "timestamp": "2026-11-30 09:16 WIB",
     "lesson": "Sesuaikan jarak Stop Loss dengan volatilitas aktual aset menggunakan indikator seperti ATR agar posisi tidak mudah keluar akibat noise pasar yang wajar."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-06 09:03 WIB",
     "lesson": "Berikan ruang bernapas yang cukup pada penempatan Stop Loss sesuai tingkat volatilitas aset atau di luar area support struktural agar posisi tidak mudah terkena noise pasar."
+  },
+  {
+    "timestamp": "2026-12-09 19:31 WIB",
+    "lesson": "Gunakan indikator volatilitas seperti ATR atau tempatkan titik pembatas risiko di atas struktur resistensi terkuat untuk memberikan ruang gerak wajar bagi harga."
   }
 ]
