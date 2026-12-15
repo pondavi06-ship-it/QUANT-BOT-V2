@@ -1,25 +1,27 @@
 {
   "equity_usdt": 8.59,
-  "active": false,
-  "coin": null,
-  "bias": null,
-  "entry": null,
-  "sl": null,
-  "original_sl": null,
-  "tp1": null,
-  "tp2": null,
-  "tp3": null,
-  "margin_usdt": null,
-  "leverage": null,
-  "notional_usdt": null,
+  "active": true,
+  "coin": "SOXLUSDT",
+  "bias": "SHORT",
+  "entry": 31.617444,
+  "sl": 31.989072,
+  "original_sl": 31.989072,
+  "tp1": 31.06,
+  "tp2": 30.502557,
+  "tp3": 29.759299,
+  "margin_usdt": 2.15,
+  "leverage": 10,
+  "notional_usdt": 21.5,
   "entry_filled": false,
   "pending_candles_count": 0,
   "tp1_hit": false,
   "tp2_hit": false,
-  "last_checked_candle_ts": 0,
+  "last_checked_candle_ts": 1797327000000,
   "last_telegram_update_id": 420022516,
   "daily_tracker": {
     "date": "2026-12-15",
-    "symbols": []
+    "symbols": [
+      "SOXLUSDT"
+    ]
   }
 }
