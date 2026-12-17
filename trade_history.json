@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10 02:16 WIB",
-    "lesson": "Sesuaikan jarak stop loss dengan tingkat volatilitas atau ATR aset agar posisi tidak mudah terkena likuidasi dini akibat fluktuasi harga yang normal."
-  },
-  {
     "timestamp": "2026-12-11 17:16 WIB",
     "lesson": "Selalu berikan buffer Stop Loss yang cukup di atas area resistensi untuk mengantisipasi spike harga sementara pada pasar kripto yang volatil."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-14 22:02 WIB",
     "lesson": "Sesuaikan penempatan jarak Stop Loss dengan tingkat volatilitas atau ATR aset agar posisi tidak mudah tersapu oleh noise pergerakan harga jangka pendek."
+  },
+  {
+    "timestamp": "2026-12-18 00:46 WIB",
+    "lesson": "Pastikan struktur harga benar-benar menunjukkan konfirmasi pembalikan arah sebelum membuka posisi short agar tidak terjebak melawan momentum tren naik yang dominan."
   }
 ]
