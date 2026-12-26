@@ -1,25 +1,27 @@
 {
   "equity_usdt": 7.89,
-  "active": false,
-  "coin": null,
-  "bias": null,
-  "entry": null,
-  "sl": null,
-  "original_sl": null,
-  "tp1": null,
-  "tp2": null,
-  "tp3": null,
-  "margin_usdt": null,
-  "leverage": null,
-  "notional_usdt": null,
+  "active": true,
+  "coin": "HYPEUSDT",
+  "bias": "LONG",
+  "entry": 69.410555,
+  "sl": 68.763592,
+  "original_sl": 68.763592,
+  "tp1": 70.381,
+  "tp2": 71.351445,
+  "tp3": 72.645372,
+  "margin_usdt": 1.97,
+  "leverage": 10,
+  "notional_usdt": 19.7,
   "entry_filled": false,
   "pending_candles_count": 0,
   "tp1_hit": false,
   "tp2_hit": false,
-  "last_checked_candle_ts": 0,
+  "last_checked_candle_ts": 1798282800000,
   "last_telegram_update_id": 420022516,
   "daily_tracker": {
     "date": "2026-12-26",
-    "symbols": []
+    "symbols": [
+      "HYPEUSDT"
+    ]
   }
 }
