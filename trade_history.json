@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14 22:02 WIB",
-    "lesson": "Sesuaikan penempatan jarak Stop Loss dengan tingkat volatilitas atau ATR aset agar posisi tidak mudah tersapu oleh noise pergerakan harga jangka pendek."
-  },
-  {
     "timestamp": "2026-12-18 00:46 WIB",
     "lesson": "Pastikan struktur harga benar-benar menunjukkan konfirmasi pembalikan arah sebelum membuka posisi short agar tidak terjebak melawan momentum tren naik yang dominan."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-28 21:16 WIB",
     "lesson": "Sesuaikan jarak Stop Loss dengan volatilitas rata-rata aset agar posisi tidak mudah tersapu oleh fluktuasi harga normal."
+  },
+  {
+    "timestamp": "2026-12-29 06:31 WIB",
+    "lesson": "Saat mengambil posisi short di bawah level psikologis bulat pada emas, pastikan jarak Stop Loss disesuaikan dengan volatilitas ATR atau tunggu konfirmasi penolakan harga yang lebih solid."
   }
 ]
