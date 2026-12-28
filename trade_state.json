@@ -1,25 +1,27 @@
 {
   "equity_usdt": 8.06,
-  "active": false,
-  "coin": null,
-  "bias": null,
-  "entry": null,
-  "sl": null,
-  "original_sl": null,
-  "tp1": null,
-  "tp2": null,
-  "tp3": null,
-  "margin_usdt": null,
-  "leverage": null,
-  "notional_usdt": null,
+  "active": true,
+  "coin": "XAGUSDT",
+  "bias": "SHORT",
+  "entry": 41.654865,
+  "sl": 41.956442,
+  "original_sl": 41.956442,
+  "tp1": 41.2025,
+  "tp2": 40.750135,
+  "tp3": 40.146981,
+  "margin_usdt": 2.02,
+  "leverage": 10,
+  "notional_usdt": 20.2,
   "entry_filled": false,
   "pending_candles_count": 0,
   "tp1_hit": false,
   "tp2_hit": false,
-  "last_checked_candle_ts": 0,
+  "last_checked_candle_ts": 1798464600000,
   "last_telegram_update_id": 420022516,
   "daily_tracker": {
     "date": "2026-12-28",
-    "symbols": []
+    "symbols": [
+      "XAGUSDT"
+    ]
   }
 }
