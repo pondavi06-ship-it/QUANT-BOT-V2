@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21 07:31 WIB",
-    "lesson": "Sesuaikan jarak Stop Loss dengan rata-rata volatilitas harian atau intraday aset seperti menggunakan indikator ATR agar posisi tidak mudah tersapu oleh noise pasar."
-  },
-  {
     "timestamp": "2026-12-23 20:46 WIB",
     "lesson": "Berikan ruang bernapas yang lebih proporsional pada stop loss dengan mempertimbangkan tingkat volatilitas aset agar posisi tidak mudah tersapu oleh noise pasar."
   },
@@ -18,5 +14,9 @@
   {
     "timestamp": "2026-12-30 13:16 WIB",
     "lesson": "Sesuaikan jarak Stop Loss dengan rentang volatilitas wajar aset agar posisi memiliki ruang gerak yang cukup sebelum skenario pergerakan harga terkonfirmasi."
+  },
+  {
+    "timestamp": "2026-12-30 16:33 WIB",
+    "lesson": "Tempatkan Stop Loss di luar rentang volatilitas normal aset agar posisi tidak mudah tersentuh oleh pergerakan harga yang bersifat acak."
   }
 ]
