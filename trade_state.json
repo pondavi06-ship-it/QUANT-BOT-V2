@@ -1,25 +1,27 @@
 {
   "equity_usdt": 7.35,
-  "active": false,
-  "coin": null,
-  "bias": null,
-  "entry": null,
-  "sl": null,
-  "original_sl": null,
-  "tp1": null,
-  "tp2": null,
-  "tp3": null,
-  "margin_usdt": null,
-  "leverage": null,
-  "notional_usdt": null,
+  "active": true,
+  "coin": "TAOUSDT",
+  "bias": "SHORT",
+  "entry": 154.920766,
+  "sl": 156.447944,
+  "original_sl": 156.447944,
+  "tp1": 152.63,
+  "tp2": 150.339234,
+  "tp3": 147.284879,
+  "margin_usdt": 1.84,
+  "leverage": 10,
+  "notional_usdt": 18.4,
   "entry_filled": false,
   "pending_candles_count": 0,
   "tp1_hit": false,
   "tp2_hit": false,
-  "last_checked_candle_ts": 0,
+  "last_checked_candle_ts": 1798767000000,
   "last_telegram_update_id": 420022516,
   "daily_tracker": {
     "date": "2027-01-01",
-    "symbols": []
+    "symbols": [
+      "TAOUSDT"
+    ]
   }
 }
