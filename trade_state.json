@@ -16,13 +16,10 @@
   "pending_candles_count": 0,
   "tp1_hit": false,
   "tp2_hit": false,
-  "last_checked_candle_ts": 1798821900000,
+  "last_checked_candle_ts": 1798822800000,
   "last_telegram_update_id": 420022516,
   "daily_tracker": {
-    "date": "2027-01-01",
-    "symbols": [
-      "SOXSUSDT",
-      "TAOUSDT"
-    ]
+    "date": "2027-01-02",
+    "symbols": []
   }
 }
